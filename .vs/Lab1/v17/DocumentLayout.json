@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vaidas.lau199\\Lab1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F698802D-D2DC-416E-947B-EDEA35A7401E}|Lab1.app\\Lab1.App.csproj|c:\\users\\vaidas.lau199\\lab1\\lab1.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F698802D-D2DC-416E-947B-EDEA35A7401E}|Lab1.app\\Lab1.App.csproj|solutionrelative:lab1.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F698802D-D2DC-416E-947B-EDEA35A7401E}|Lab1.app\\Lab1.App.csproj|c:\\users\\vaidas.lau199\\lab1\\lab1.app\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{F698802D-D2DC-416E-947B-EDEA35A7401E}|Lab1.app\\Lab1.App.csproj|solutionrelative:lab1.app\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\vaidas.lau199\\Lab1\\Lab1.App\\README.md",
+              "RelativeDocumentMoniker": "Lab1.App\\README.md",
+              "ToolTip": "C:\\Users\\vaidas.lau199\\Lab1\\Lab1.App\\README.md",
+              "RelativeToolTip": "Lab1.App\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-02-11T08:50:41.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vaidas.lau199\\Lab1\\Lab1.App\\Program.cs",
+              "RelativeDocumentMoniker": "Lab1.App\\Program.cs",
+              "ToolTip": "C:\\Users\\vaidas.lau199\\Lab1\\Lab1.App\\Program.cs",
+              "RelativeToolTip": "Lab1.App\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T08:50:07.986Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
